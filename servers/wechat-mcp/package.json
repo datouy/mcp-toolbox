@@ -1,0 +1,37 @@
+{
+  "name": "@dtou/wechat-mcp",
+  "version": "0.1.0",
+  "description": "微信生态 MCP Server：公众号草稿/发布、素材管理、自定义菜单、模板消息、数据看板。未配置凭证自动进入 mock 模式",
+  "keywords": ["mcp", "model-context-protocol", "wechat", "weixin", "gongzhonghao", "official-account", "claude", "cursor"],
+  "author": "Dtou",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "wechat-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.3"
+  }
+}

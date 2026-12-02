@@ -1,0 +1,24 @@
+{
+  "name": "mcp-toolbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP 工具集合仓库：社媒自动化 / 微信生态 / RAG 检索，一组 Claude / Cursor 即装即用的 MCP servers",
+  "workspaces": [
+    "servers/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "clean": "npm run clean --workspaces --if-present",
+    "dev:social": "tsx servers/social-media-mcp/src/index.ts",
+    "dev:wechat": "tsx servers/wechat-mcp/src/index.ts",
+    "dev:rag": "tsx servers/rag-mcp/src/index.ts",
+    "publish:all": "npm run build && npm publish --workspaces --access public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

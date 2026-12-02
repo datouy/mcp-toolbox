@@ -1,0 +1,37 @@
+{
+  "name": "@dtou/social-media-mcp",
+  "version": "0.1.0",
+  "description": "社媒自动化 MCP Server：内容计划、日历管理、草稿箱、定时发布队列、爆款文案生成。支持真实平台发布 adapter（Twitter/微博/公众号/小红书 webhook）",
+  "keywords": ["mcp", "model-context-protocol", "social-media", "automation", "xiaohongshu", "weibo", "twitter", "claude", "cursor"],
+  "author": "Dtou",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "social-media-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.3"
+  }
+}
