@@ -23,7 +23,6 @@ import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
-import { z } from "zod";
 import { randomUUID } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -149,7 +148,9 @@ const server = new Server(
   { capabilities: { tools: {} } }
 );
 
-const PLATFORM_ENUM = z.enum(["xiaohongshu", "weibo", "twitter", "gongzhonghao", "douyin", "bilibili", "other"]);
+const PLATFORMS = ["xiaohongshu", "weibo", "twitter", "gongzhonghao", "douyin", "bilibili", "other"];
+const PLATFORM_ENUM = { type: "string", enum: PLATFORMS, description: "目标平台" };
+const COPY_PLATFORM_ENUM = { type: "string", enum: ["xiaohongshu", "weibo", "twitter", "gongzhonghao"] };
 
 server.setRequestHandler(ListToolsRequestSchema, async () => ({
   tools: [
@@ -247,7 +248,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
       inputSchema: {
         type: "object",
         properties: {
-          platform: z.enum(["xiaohongshu", "weibo", "twitter", "gongzhonghao"]),
+          platform: COPY_PLATFORM_ENUM,
           topic: { type: "string" },
           points: { type: "array", items: { type: "string" }, description: "核心要点（1-5 条）" },
         },

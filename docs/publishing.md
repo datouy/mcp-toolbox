@@ -6,7 +6,7 @@
 
 1. 注册 npm 账号：https://www.npmjs.com/signup
 2. 确认用户名（`npm whoami` 会显示）。
-   - 如果用户名 **不是 `dtou`**，需要把三个包的 scope 从 `@dtou/` 改成你的：
+   - 如果用户名 **不是 `dtou`**，需要把三个包的 scope 从 `@datouy/` 改成你的：
      ```powershell
      # 在仓库根目录，把 @dtou 批量替换成 @你的用户名（3 个 servers/*/package.json + README）
      ```
@@ -31,8 +31,8 @@ npm run publish:all
 ## 发布后验证
 
 ```powershell
-npx -y @dtou/social-media-mcp   # 应启动 server 并挂起（Ctrl+C 退出）
-npm view @dtou/rag-mcp          # 查看已发布信息
+npx -y @datouy/social-media-mcp   # 应启动 server 并挂起（Ctrl+C 退出）
+npm view @datouy/rag-mcp          # 查看已发布信息
 ```
 
 ## 版本升级

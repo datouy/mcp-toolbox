@@ -1,10 +1,28 @@
 {
-  "name": "@dtou/wechat-mcp",
+  "name": "@datouy/wechat-mcp",
   "version": "0.1.0",
   "description": "微信生态 MCP Server：公众号草稿/发布、素材管理、自定义菜单、模板消息、数据看板。未配置凭证自动进入 mock 模式",
-  "keywords": ["mcp", "model-context-protocol", "wechat", "weixin", "gongzhonghao", "official-account", "claude", "cursor"],
-  "author": "Dtou",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wechat",
+    "weixin",
+    "gongzhonghao",
+    "official-account",
+    "claude",
+    "cursor"
+  ],
+  "author": "datouy",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/datouy/mcp-toolbox.git",
+    "directory": "servers/wechat-mcp"
+  },
+  "homepage": "https://github.com/datouy/mcp-toolbox/tree/main/servers/wechat-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/datouy/mcp-toolbox/issues"
+  },
   "type": "module",
   "bin": {
     "wechat-mcp": "./dist/index.js"
@@ -27,8 +45,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.0",
-    "zod": "^3.24.0"
+    "@modelcontextprotocol/sdk": "^1.12.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

@@ -12,9 +12,9 @@
 ```json
 {
   "mcpServers": {
-    "social-media": { "command": "npx", "args": ["-y", "@dtou/social-media-mcp"] },
-    "wechat":       { "command": "npx", "args": ["-y", "@dtou/wechat-mcp"] },
-    "rag":          { "command": "npx", "args": ["-y", "@dtou/rag-mcp"] }
+    "social-media": { "command": "npx", "args": ["-y", "@datouy/social-media-mcp"] },
+    "wechat":       { "command": "npx", "args": ["-y", "@datouy/wechat-mcp"] },
+    "rag":          { "command": "npx", "args": ["-y", "@datouy/rag-mcp"] }
   }
 }
 ```

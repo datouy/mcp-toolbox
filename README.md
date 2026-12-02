@@ -1,24 +1,31 @@
 # MCP Toolbox
 
+[![CI](https://github.com/datouy/mcp-toolbox/actions/workflows/ci.yml/badge.svg)](https://github.com/datouy/mcp-toolbox/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
+[![MCP](https://img.shields.io/badge/MCP-compatible-blue.svg)](https://modelcontextprotocol.io)
+
 > 一组即装即用的 MCP Server：**社媒自动化 · 微信生态 · RAG 检索**
 > 支持 Claude Desktop / Cursor / 任何 MCP 兼容客户端，Node.js >= 18。
-> 已发布到 npm，`npx` 一行即用，无需克隆本仓库。
+> 发布到 npm 后 `npx` 一行即用；当前可直接从本仓库构建使用。
 
 ## 一行安装（npx）
 
+> ⏳ 尚未发布到 npm。发布后即可用下列命令；现在请用下方「本地构建」方式。
+
 | Server | npx 命令 |
 |---|---|
-| 社媒自动化 | `npx -y @dtou/social-media-mcp` |
-| 微信生态 | `npx -y @dtou/wechat-mcp` |
-| RAG 检索 | `npx -y @dtou/rag-mcp` |
+| 社媒自动化 | `npx -y @datouy/social-media-mcp` |
+| 微信生态 | `npx -y @datouy/wechat-mcp` |
+| RAG 检索 | `npx -y @datouy/rag-mcp` |
 
 ## 包含的 Servers
 
 | Server | 说明 | 工具数 | 外部依赖 |
 |---|---|---|---|
-| [@dtou/social-media-mcp](servers/social-media-mcp) | 社媒自动化：内容计划、日历、草稿箱、定时发布队列、爆款文案模板、**真实平台发布 adapter** | 9 | 无（本地 JSON 存储），发布 adapter 按平台配环境变量 |
-| [@dtou/wechat-mcp](servers/wechat-mcp) | 微信生态：公众号草稿/发布、素材上传、自定义菜单、模板消息、数据看板 | 9 | 公众号 AppID/AppSecret（缺省自动 mock 模式） |
-| [@dtou/rag-mcp](servers/rag-mcp) | RAG 检索：文档摄入、分块索引、向量/BM25 混合检索、引用问答 | 7 | 可选 OpenAI 兼容 embedding/chat（缺省纯本地 BM25） |
+| [@datouy/social-media-mcp](servers/social-media-mcp) | 社媒自动化：内容计划、日历、草稿箱、定时发布队列、爆款文案模板、**真实平台发布 adapter** | 9 | 无（本地 JSON 存储），发布 adapter 按平台配环境变量 |
+| [@datouy/wechat-mcp](servers/wechat-mcp) | 微信生态：公众号草稿/发布、素材上传、自定义菜单、模板消息、数据看板 | 9 | 公众号 AppID/AppSecret（缺省自动 mock 模式） |
+| [@datouy/rag-mcp](servers/rag-mcp) | RAG 检索：文档摄入、分块索引、向量/BM25 混合检索、引用问答 | 7 | 可选 OpenAI 兼容 embedding/chat（缺省纯本地 BM25） |
 
 ## 安装到 Claude Desktop（npx 方式，推荐）
 
@@ -32,28 +39,28 @@
   "mcpServers": {
     "social-media": {
       "command": "npx",
-      "args": ["-y", "@dtou/social-media-mcp"]
+      "args": ["-y", "@datouy/social-media-mcp"]
     },
     "wechat": {
       "command": "npx",
-      "args": ["-y", "@dtou/wechat-mcp"]
+      "args": ["-y", "@datouy/wechat-mcp"]
     },
     "rag": {
       "command": "npx",
-      "args": ["-y", "@dtou/rag-mcp"]
+      "args": ["-y", "@datouy/rag-mcp"]
     }
   }
 }
 ```
 
-> Windows 上如 `npx` 无法识别，改用 `"command": "cmd", "args": ["/c", "npx", "-y", "@dtou/rag-mcp"]`，或写 `npx.cmd` 的绝对路径。
+> Windows 上如 `npx` 无法识别，改用 `"command": "cmd", "args": ["/c", "npx", "-y", "@datouy/rag-mcp"]`，或写 `npx.cmd` 的绝对路径。
 
 加环境变量（在对应 server 块里加 `env`）：
 
 ```json
 "rag": {
   "command": "npx",
-  "args": ["-y", "@dtou/rag-mcp"],
+  "args": ["-y", "@datouy/rag-mcp"],
   "env": {
     "RAG_DATA_DIR": "C:\\Users\\你\\rag-data",
     "RAG_EMBED_API_KEY": "sk-...",
@@ -126,7 +133,7 @@ npm run dev:rag      # RAG 检索
 
 ## 各 Server 工具速览
 
-### @dtou/social-media-mcp（9 个工具）
+### @datouy/social-media-mcp（9 个工具）
 
 | 工具 | 用途 |
 |---|---|
@@ -137,7 +144,7 @@ npm run dev:rag      # RAG 检索
 | `social_generate_copy` | 爆款文案模板：小红书/微博/Twitter/公众号风格 |
 | `social_adapter_status` | 查看各发布平台的配置状态 |
 
-### @dtou/wechat-mcp（9 个工具）
+### @datouy/wechat-mcp（9 个工具）
 
 | 工具 | 用途 |
 |---|---|
@@ -150,7 +157,7 @@ npm run dev:rag      # RAG 检索
 
 未配置 AppID/AppSecret 时进入 **mock 模式**，所有写操作返回模拟结果，方便本地调试流程。
 
-### @dtou/rag-mcp（7 个工具）
+### @datouy/rag-mcp（7 个工具）
 
 | 工具 | 用途 |
 |---|---|

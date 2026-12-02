@@ -1,4 +1,4 @@
-# @dtou/social-media-mcp
+# @datouy/social-media-mcp
 
 社媒自动化 MCP Server：内容计划、选题日历、草稿箱、定时发布队列、爆款文案模板，以及**真实平台发布 adapter**（Twitter / 微博 / 公众号 / 小红书 / 抖音 / B站 webhook）。
 
@@ -7,7 +7,7 @@
 ```json
 {
   "mcpServers": {
-    "social-media": { "command": "npx", "args": ["-y", "@dtou/social-media-mcp"] }
+    "social-media": { "command": "npx", "args": ["-y", "@datouy/social-media-mcp"] }
   }
 }
 ```

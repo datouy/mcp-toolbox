@@ -3,6 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "description": "MCP 工具集合仓库：社媒自动化 / 微信生态 / RAG 检索，一组 Claude / Cursor 即装即用的 MCP servers",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/datouy/mcp-toolbox.git"
+  },
+  "homepage": "https://github.com/datouy/mcp-toolbox#readme",
   "workspaces": [
     "servers/*"
   ],
@@ -16,6 +22,9 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "overrides": {
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "tsx": "^4.19.2",

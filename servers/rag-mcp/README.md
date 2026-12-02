@@ -1,4 +1,4 @@
-# @dtou/rag-mcp
+# @datouy/rag-mcp
 
 RAG 检索 MCP Server：文档摄入、分块索引、向量/BM25 混合检索、带引用的问答。**零依赖开箱即用**（本地 BM25），可选 OpenAI 兼容 embedding/chat 增强为向量检索 + LLM 生成。
 
@@ -7,7 +7,7 @@ RAG 检索 MCP Server：文档摄入、分块索引、向量/BM25 混合检索�
 ```json
 {
   "mcpServers": {
-    "rag": { "command": "npx", "args": ["-y", "@dtou/rag-mcp"] }
+    "rag": { "command": "npx", "args": ["-y", "@datouy/rag-mcp"] }
   }
 }
 ```

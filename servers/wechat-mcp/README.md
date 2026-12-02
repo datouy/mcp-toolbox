@@ -1,4 +1,4 @@
-# @dtou/wechat-mcp
+# @datouy/wechat-mcp
 
 微信生态 MCP Server：公众号草稿/发布、素材上传、自定义菜单、模板消息、数据看板。未配置凭证自动进入 mock 模式，便于本地调试。
 
@@ -9,7 +9,7 @@
   "mcpServers": {
     "wechat": {
       "command": "npx",
-      "args": ["-y", "@dtou/wechat-mcp"],
+      "args": ["-y", "@datouy/wechat-mcp"],
       "env": { "WECHAT_APPID": "你的AppID", "WECHAT_APPSECRET": "你的AppSecret" }
     }
   }
