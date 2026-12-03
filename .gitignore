@@ -9,3 +9,8 @@ data/
 # é˜²æ­¢ tsx dev æŠŠç¼–è¯‘äº§ç‰©å†™è¿› src
 servers/*/src/*.js
 servers/*/src/*.d.ts
+
+# µ÷ÊÔ/·¢²¼ÈÕÖ¾
+*-transcript.txt
+npmlogin.*
+publish.log
