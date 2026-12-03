@@ -3,21 +3,23 @@
 [![CI](https://github.com/datouy/mcp-toolbox/actions/workflows/ci.yml/badge.svg)](https://github.com/datouy/mcp-toolbox/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
-[![MCP](https://img.shields.io/badge/MCP-compatible-blue.svg)](https://modelcontextprotocol.io)
+[![npm social](https://img.shields.io/npm/v/@datouy/social-media-mcp.svg?label=social-media-mcp)](https://www.npmjs.com/package/@datouy/social-media-mcp)
+[![npm wechat](https://img.shields.io/npm/v/@datouy/wechat-mcp.svg?label=wechat-mcp)](https://www.npmjs.com/package/@datouy/wechat-mcp)
+[![npm rag](https://img.shields.io/npm/v/@datouy/rag-mcp.svg?label=rag-mcp)](https://www.npmjs.com/package/@datouy/rag-mcp)
 
 > 一组即装即用的 MCP Server：**社媒自动化 · 微信生态 · RAG 检索**
 > 支持 Claude Desktop / Cursor / 任何 MCP 兼容客户端，Node.js >= 18。
-> 发布到 npm 后 `npx` 一行即用；当前可直接从本仓库构建使用。
+> **已发布到 npm**，`npx` 一行即用，无需克隆本仓库。
 
 ## 一行安装（npx）
 
-> ⏳ 尚未发布到 npm。发布后即可用下列命令；现在请用下方「本地构建」方式。
+| Server | npx 命令 | 工具数 |
+|---|---|---|
+| 社媒自动化 | `npx -y @datouy/social-media-mcp` | 9 |
+| 微信生态 | `npx -y @datouy/wechat-mcp` | 9 |
+| RAG 检索 | `npx -y @datouy/rag-mcp` | 7 |
 
-| Server | npx 命令 |
-|---|---|
-| 社媒自动化 | `npx -y @datouy/social-media-mcp` |
-| 微信生态 | `npx -y @datouy/wechat-mcp` |
-| RAG 检索 | `npx -y @datouy/rag-mcp` |
+首次运行会自动下载依赖包（约 20 秒），之后走缓存秒开。
 
 ## 包含的 Servers
 

@@ -1,6 +1,6 @@
 {
   "name": "@datouy/wechat-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "微信生态 MCP Server：公众号草稿/发布、素材管理、自定义菜单、模板消息、数据看板。未配置凭证自动进入 mock 模式",
   "keywords": [
     "mcp",
@@ -25,7 +25,7 @@
   },
   "type": "module",
   "bin": {
-    "wechat-mcp": "./dist/index.js"
+    "wechat-mcp": "dist/index.js"
   },
   "files": [
     "dist",
@@ -35,7 +35,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && node ../../scripts/add-shebang.mjs dist/index.js",
     "prepublishOnly": "npm run build",
     "start": "node dist/index.js",
     "dev": "tsx src/index.ts",

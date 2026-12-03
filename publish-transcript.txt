@@ -1,0 +1,88 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20261203100051
+用户名: DESKTOP-931D4FC\Dtou
+RunAs 用户: DESKTOP-931D4FC\Dtou
+配置名称: 
+计算机: DESKTOP-931D4FC (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -NoProfile -Command $host.UI.RawUI.WindowTitle = '===== npm 发布 - 请输入 OTP ====='
+$host.UI.RawUI.BackgroundColor = 'Black'
+Clear-Host
+Start-Transcript -Path 'E:\project\Dtou\mcp-toolbox\publish-transcript.txt' -Force | Out-Null
+Write-Host ''
+Write-Host '==================================================' -ForegroundColor Yellow
+Write-Host ' npm 发布：3 个包' -ForegroundColor Cyan
+Write-Host '==================================================' -ForegroundColor Yellow
+Write-Host ''
+Write-Host ' 看到下面这行时，输入验证器 App 里的 6 位数字：' -ForegroundColor White
+Write-Host ' Enter OTP:' -ForegroundColor Red
+Write-Host ''
+Start-Sleep -Seconds 2
+cd 'E:\project\Dtou\mcp-toolbox'
+npm publish --workspaces --access public
+Write-Host ''
+Write-Host '==================================================' -ForegroundColor Yellow
+Stop-Transcript | Out-Null
+Read-Host '结束，按回车关闭'
+进程 ID: 28284
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==================================================
+ npm 发布：3 个包
+==================================================
+
+ 看到下面这行时，输入验证器 App 里的 6 位数字：
+ Enter OTP:
+
+
+> @datouy/rag-mcp@0.1.0 prepublishOnly
+> npm run build
+
+
+> @datouy/rag-mcp@0.1.0 build
+> tsc -p tsconfig.json
+
+npm warn publish npm auto-corrected some errors in your package.json when publishing.  Please run "npm pkg fix" to addre
+ss these errors.
+npm warn publish errors corrected:
+npm warn publish "bin[rag-mcp]" script name was cleaned
+npm notice
+npm notice package: @datouy/rag-mcp@0.1.0
+npm notice Tarball Contents
+npm notice 712B README.md
+npm notice 754B dist/index.d.ts
+npm notice 16.2kB dist/index.js
+npm notice 1.4kB package.json
+npm notice Tarball Details
+npm notice name: @datouy/rag-mcp
+npm notice version: 0.1.0
+npm notice filename: datouy-rag-mcp-0.1.0.tgz
+npm notice package size: 5.8 kB
+npm notice unpacked size: 19.0 kB
+npm notice shasum: c79b47276f2a3b27533df802eef4714e28f4bd2e
+npm notice integrity: sha512-ybrWes8qboH0Y[...]Vq/4PmAuQpXrQ==
+npm notice total files: 4
+npm notice
+npm notice Publishing to https://registry.npmjs.org with tag latest and public access
+npm error code E403
+npm error 403 403 Forbidden - PUT https://registry.npmjs.org/@datouy%2frag-mcp - Two-factor authentication or granular a
+ccess token with bypass 2fa enabled is required to publish packages.
+npm error 403 In most cases, you or one of your dependencies are requesting
+npm error 403 a package version that is forbidden by your security policy, or
+npm error 403 on a server you do not have access to.
+npm error A complete log of this run can be found in: E:\environment\nodejs\node_cache\_logs\2026-12-03T02_00_53_468Z-de
+bug-0.log
+
+==================================================
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20261203100056
+**********************

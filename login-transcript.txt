@@ -1,0 +1,51 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20261203100152
+用户名: DESKTOP-931D4FC\Dtou
+RunAs 用户: DESKTOP-931D4FC\Dtou
+配置名称: 
+计算机: DESKTOP-931D4FC (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -NoProfile -Command $host.UI.RawUI.WindowTitle = '===== npm 浏览器登录 ====='
+Clear-Host
+Start-Transcript -Path 'E:\project\Dtou\mcp-toolbox\login-transcript.txt' -Force | Out-Null
+Write-Host ''
+Write-Host '########################################################' -ForegroundColor Yellow
+Write-Host '# npm 浏览器登录 #' -ForegroundColor Cyan
+Write-Host '# 1. 会自动打开浏览器（可能先出现 Cloudflare 人机验证） #' -ForegroundColor White
+Write-Host '# 2. 通过验证后登录 npm 账号 datouy #' -ForegroundColor White
+Write-Host '# 3. 网页提示成功后回到这个窗口 #' -ForegroundColor White
+Write-Host '########################################################' -ForegroundColor Yellow
+Write-Host ''
+Start-Sleep -Seconds 1
+cd 'E:\project\Dtou\mcp-toolbox'
+npm login --auth-type=web
+Write-Host ''
+Write-Host '===== whoami =====' -ForegroundColor Green
+npm whoami
+Write-Host ''
+Stop-Transcript | Out-Null
+Read-Host '按回车关闭'
+进程 ID: 24604
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+########################################################
+# npm 浏览器登录 #
+# 1. 会自动打开浏览器（可能先出现 Cloudflare 人机验证） #
+# 2. 通过验证后登录 npm 账号 datouy #
+# 3. 网页提示成功后回到这个窗口 #
+########################################################
+
+npm notice Log in on https://registry.npmjs.org/
+npm notice npm tokens that bypass 2FA are being restricted for account changes and direct publishing. Learn how to prepa
+re: https://gh.io/npm-gat-bypass2fa-deprecation
+Login at:
+https://www.npmjs.com/login?next=/login/cli/620a520d-3b59-4d0d-ad72-86d15212268b
+Press ENTER to open in the browser...

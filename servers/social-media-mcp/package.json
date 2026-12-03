@@ -1,6 +1,6 @@
 {
   "name": "@datouy/social-media-mcp",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "社媒自动化 MCP Server：内容计划、日历管理、草稿箱、定时发布队列、爆款文案生成。支持真实平台发布 adapter（Twitter/微博/公众号/小红书 webhook）",
   "keywords": [
     "mcp",
@@ -26,7 +26,7 @@
   },
   "type": "module",
   "bin": {
-    "social-media-mcp": "./dist/index.js"
+    "social-media-mcp": "dist/index.js"
   },
   "files": [
     "dist",
@@ -36,7 +36,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && node ../../scripts/add-shebang.mjs dist/index.js",
     "prepublishOnly": "npm run build",
     "start": "node dist/index.js",
     "dev": "tsx src/index.ts",
